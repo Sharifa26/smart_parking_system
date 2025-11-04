@@ -50,6 +50,18 @@ vehicle:
  + id
  + number plate
  + type
+---
+createVehicle(numberPlate, type)
+findVehicleById(id)
+findVehicleByNumber(numberPlate)
+getAllVehicles()
+deleteVehicle(id)
+
+Display Screen:
+ + id
+ + parking lot id
+ + parking spot id
+ + vehicle id
 
 parking Spot:
  + id
@@ -70,3 +82,29 @@ Parking Floor:
  ---
  getAvailableSpot(size):parking spot || null
  underMaintenance()
+
+
+ Entry point:
+ + id
+ + parking lot id
+---
+createEntry(parking lot id)
+deleteEntry(id)
+
+Exit point:
+ + id
+ + parking lot id
+---
+createExit(parking lot id)
+deleteExit(id)
+
+Ticket:
+ + id
+ + vehicle id
+ + parking lot id
+ + parking spot id
+ + parking lot id
+ + parking spot id
+--- 
+createTicket(vehicle id, parking lot id, parking spot id)
+deleteTicket(id)
